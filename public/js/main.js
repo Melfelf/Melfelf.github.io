@@ -1,3 +1,14 @@
+function enableBackLink() {
+  const backLink = document.querySelector('#back-link');
+  if (!backLink) return;
+  backLink.addEventListener('click', (e) => {
+    if (document.referrer && location.href.startsWith(document.referrer) && !location.hash) {
+      e.preventDefault();
+      history.back();
+    }
+  });
+}
+
 function enableThemeToggle() {
   const themeToggle = document.querySelector('#theme-toggle');
   if (!themeToggle) return;
@@ -246,6 +257,7 @@ function enableReaction() {
 enableThemeToggle();
 enablePrerender();
 enableRssMask();
+enableBackLink();
 if (document.body.classList.contains('post')) {
   enableOutdateAlert();
   addBackToTopBtn();
