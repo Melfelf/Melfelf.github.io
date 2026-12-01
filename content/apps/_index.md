@@ -17,9 +17,11 @@ Zwei Apps, zwei unterschiedliche Aufgaben: Fokusfuchs hilft beim regelmässigen 
 
 Comics zeichnen, Handschrift üben, Schulübungen und Konzentrationstraining. Lokale Profile, Tagesziel, XP und Abzeichen machen den eigenen Fortschritt sichtbar. Die App benötigt kein Konto und enthält weder Werbung noch Analyse-Tracking.
 
-Im App Store ist Version 2.3 erhältlich. Sie bringt die Zahlenreise: Zahlwörter auf Französisch, Italienisch oder Englisch hören und im Quiz zuordnen. Unter «Heute» sind die Übungen schneller zu finden. Dazu gehören die Comic-Werkstatt aus Version 2.2 und das Handschrifttraining mit Apple Pencil aus Version 2.0.
+In der Zahlenreise ordnest du Zahlwörter im Quiz zu. Unter «Heute» findest du auch die Comic-Werkstatt und das Handschrifttraining mit dem Apple Pencil.
 
-Das nächste Update 2.5.0 bringt «Fuchs spricht». Du kannst Anleitungen, Rückmeldungen und Lesetexte mit vier Fuchsstimmen anhören. Für neu erzeugte Sprache brauchst du ein Gerät mit mindestens 8 GB Arbeitsspeicher und einen einmaligen WLAN-Download von rund 1,7 GB. Auf «Heute» gibt es einen zentralen Lautsprecher und die Stufen heissen «leicht», «mittel» und «knifflig».
+Version 2.5.0 ist im App Store erhältlich. Mit «Fuchs spricht» liest der Fuchs auf Wunsch vor. Du kannst Anleitungen, Rückmeldungen und Lesetexte mit vier Fuchsstimmen anhören. Für neu erzeugte Sprache brauchst du ein Gerät mit mindestens 8 GB Arbeitsspeicher und einen einmaligen WLAN-Download von rund 1,7 GB. Auf «Heute» gibt es einen zentralen Lautsprecher und die Stufen heissen «leicht», «mittel» und «knifflig».
+
+Die interne TestFlight-Version 2.5.1 (Build 70) ergänzt eine Bestätigung beim Löschen von Profilen und verbessert das Vorlesen im Zahlenquiz und nach abgeschlossenen Runden.
 
 [App kennenlernen](/fokusfuchs-ios/) · [Im App Store](https://apps.apple.com/ch/app/fokusfuchs/id6799122095) · [Comic-Werkstatt](/blog/fokusfuchs-2-2-comic-werkstatt/)
 
