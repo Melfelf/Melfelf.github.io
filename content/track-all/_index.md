@@ -6,6 +6,6 @@ template = "prose.html"
 lang = "de"
 +++
 
-Track All ist ein Ernährungstagebuch für iPhone und iPad. Die App ist derzeit intern in TestFlight verfügbar.
+Track All ist ein Ernährungstagebuch für iPhone und iPad. [Track All im App Store](https://apps.apple.com/app/id6791987500)
 
 [Support](/track-all/support/) · [Datenschutz](/track-all/datenschutz/)
