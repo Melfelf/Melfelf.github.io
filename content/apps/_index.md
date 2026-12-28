@@ -27,13 +27,15 @@ Die Menüs und Anleitungen gibt es jetzt auf Deutsch und Englisch. Mit dem optio
 
 ![Track All App-Icon](/images/track-all/app-icon.png)
 
-**Version 1.0 für iPhone und iPad ab iOS 27.**
+**Version 1.9.2 für iPhone und iPad ab iOS 27.**
 
-Im App Store erhältlich in der [Schweiz](https://apps.apple.com/ch/app/track-all/id6791987500), in [Deutschland](https://apps.apple.com/de/app/track-all/id6791987500) und in [Österreich](https://apps.apple.com/at/app/track-all/id6791987500).
+Weltweit [im App Store](https://apps.apple.com/app/track-all-food-habits/id6791987500) ab 18 Jahren, in Südkorea ab 19 Jahren.
 
 Erfasse deine Mahlzeiten, passe Portionen an und vergleiche deine Einträge über mehrere Wochen. Für das manuelle Tagebuch brauchst du kein Konto.
 
-**Bei Apple eingereicht** ist Version 1.9.2 mit englischer Oberfläche und einem privaten Journal für Gewohnheiten. Die Rezeptsuche mit mehreren Zutaten wird in Version 1.9.3 intern getestet.
+Seit Version 1.9.2 kannst du Track All auf Deutsch oder Englisch nutzen und Gewohnheiten in einem privaten Journal festhalten.
+
+**Im internen Test** lässt sich in Version 1.9.3 nach mehreren Zutaten gleichzeitig suchen.
 
 [Track All kennenlernen](/track-all/) · [Support](/track-all/support/)
 
