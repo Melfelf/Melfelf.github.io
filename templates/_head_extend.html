@@ -19,6 +19,8 @@
 <meta property="og:type" content="{% if page is defined %}article{% else %}website{% endif %}">
 {% if canonical_url is containing('m-note') %}
 <meta property="og:image" content="{{ get_url(path='images/m-note/app-icon.png') }}">
+{% elif canonical_url is containing('track-all') %}
+<meta property="og:image" content="{{ get_url(path='images/track-all/app-icon.png') }}">
 {% elif canonical_url is containing('fokusfuchs') %}
 <meta property="og:image" content="{{ get_url(path='images/fokusfuchs/app-icon.png') }}">
 {% endif %}

@@ -14,7 +14,7 @@
 {% else %}
   <link id="hl" rel="stylesheet" type="text/css" href="{{ get_url(path='hl-light.css') }}" />
 {% endif %}
-<link rel="stylesheet" href="{{ get_url(path='custom.css') }}?v=20261121-3">
+<link rel="stylesheet" href="{{ get_url(path='custom.css') }}?v=20261228-1">
 {% endblock head %}
 
 {% block content %}
@@ -40,11 +40,9 @@
     </section>
 
     <section class="status-strip" aria-label="Aktueller Stand">
-      <div><span class="dot dot-live" aria-hidden="true"></span><strong>Fokusfuchs 2.5.0</strong><span>kostenlos im App Store</span></div>
-      <div><span class="dot dot-beta" aria-hidden="true"></span><strong>M-Note 0.52.2</strong><span>interne TestFlight-Beta</span></div>
-      {% for post in blog_section.pages | slice(end=1) %}
-      <a class="instant" href="{{ post.permalink }}"><span class="dot" aria-hidden="true"></span><strong>Neu im Blog</strong><span>{{ post.title }}</span></a>
-      {% endfor %}
+      <a class="instant" href="{{ get_url(path='/fokusfuchs-ios/') }}"><span class="dot dot-live" aria-hidden="true"></span><strong>Fokusfuchs 2.6.1</strong><span>weltweit im App Store</span></a>
+      <a class="instant" href="{{ get_url(path='/track-all/') }}"><span class="dot dot-live" aria-hidden="true"></span><strong>Track All 1.0</strong><span>im App Store in CH, DE und AT</span></a>
+      <a class="instant" href="{{ get_url(path='/m-note/') }}"><span class="dot dot-beta" aria-hidden="true"></span><strong>M-Note</strong><span>interne TestFlight-Beta</span></a>
     </section>
 
     <section class="block" aria-labelledby="apps-title">
@@ -62,12 +60,12 @@
               <p class="app-sub">Üben, das sich nach Spielen anfühlt</p>
             </div>
           </div>
-          <p>Zahlen auf Französisch, Italienisch oder Englisch, Handschrift mit dem Apple Pencil, eigene Comics und Konzentrationsübungen. Mit lokalen Profilen und sichtbarem Fortschritt.</p>
+          <p>Zeichne deinen ersten Comic, übe mit dem Apple Pencil oder entdecke die Zahlen von eins bis zehn in zehn Sprachen und Schriftsystemen. Der Fuchs liest dir auf Wunsch Anleitungen auf Deutsch oder Englisch vor.</p>
           <ul class="chips">
             <li>Kostenlos</li><li>Ohne Konto</li><li>Keine Werbung</li><li>iPhone &amp; iPad ab iOS 26</li>
           </ul>
           <div class="app-links">
-            <a class="btn btn-primary" href="https://apps.apple.com/ch/app/fokusfuchs/id6799122095">Im App Store</a>
+            <a class="btn btn-primary" href="https://apps.apple.com/app/id6799122095">Im App Store</a>
             <a class="btn btn-quiet instant" href="{{ get_url(path='/fokusfuchs-ios/') }}">Mehr erfahren</a>
           </div>
         </div>
@@ -90,6 +88,29 @@
           <figcaption>Konzentrationsübungen</figcaption>
         </figure>
       </div>
+
+      <article class="app app-track">
+        <div class="app-copy">
+          <div class="app-top">
+            <img src="{{ get_url(path='images/track-all/app-icon.png') }}" width="1024" height="1024" alt="" loading="lazy">
+            <div>
+              <h3>Track All</h3>
+              <p class="app-sub">Ein Tagebuch für Ernährung und Alltag</p>
+            </div>
+          </div>
+          <p>Scanne beim Frühstück den Barcode deines Müeslis und passe die Portion an. Halte auch Schlaf und Bewegung fest und vergleiche in den Berichten zwei Wochen miteinander.</p>
+          <ul class="chips">
+            <li>Tagebuch ohne Konto</li><li>JSON-Export</li><li>iPhone &amp; iPad ab iOS 27</li>
+          </ul>
+          <div class="app-links">
+            <a class="btn btn-primary instant" href="{{ get_url(path='/track-all/') }}">Track All kennenlernen</a>
+            <a class="btn btn-quiet instant" href="{{ get_url(path='/track-all/support/') }}">Zum Support</a>
+          </div>
+        </div>
+        <a class="app-art instant" href="{{ get_url(path='/track-all/') }}" aria-label="Zur Track All-Seite">
+          <img src="{{ get_url(path='images/track-all/app-icon.png') }}" width="1024" height="1024" loading="lazy" alt="">
+        </a>
+      </article>
 
       <article class="app app-note">
         <div class="app-copy">

@@ -1,29 +1,41 @@
 +++
 title = "Apps von Melfware"
-description = "Fokusfuchs und M-Note: native Apps für Konzentration und Notizen, mit Funktionen, Verfügbarkeit und Entwicklungsstand."
+description = "Fokusfuchs, Track All und M-Note für iPhone und iPad. Funktionen, Verfügbarkeit und Einblicke in die nächsten Updates."
 template = "prose.html"
 [extra]
 lang = "de"
-subtitle = "Fokusfuchs und M-Note: Funktionen, Verfügbarkeit und Entwicklungsstand."
+subtitle = "Welche Apps du schon laden kannst und was gerade im Test ist."
 +++
 
-Zwei Apps, zwei unterschiedliche Aufgaben: Fokusfuchs hilft beim regelmässigen Üben. M-Note gibt Gedanken und Aufzeichnungen einen Platz in eigenen Dateien.
+[Zum Lernen und Zeichnen](#fokusfuchs) · [Zum Ernährungstagebuch](#track-all) · [Zu den Notizen](#m-note)
 
 ## Fokusfuchs
 
 ![Fokusfuchs App-Icon](/images/fokusfuchs/app-icon.png)
 
-**Kostenlos im App Store, für iPhone und iPad ab iOS 26.**
+**Version 2.6.1 ist weltweit kostenlos im App Store erhältlich.** Für iPhone und iPad ab iOS 26.
 
-Comics zeichnen, Handschrift üben, Schulübungen und Konzentrationstraining. Lokale Profile, Tagesziel, XP und Abzeichen machen den eigenen Fortschritt sichtbar. Die App benötigt kein Konto und enthält weder Werbung noch Analyse-Tracking.
+Zeichne in zwölf Lektionen deinen ersten Comic oder übe Handschrift, Uhrzeiten und Kopfrechnen. Jedes Profil hat sein eigenes Tagesziel. Der Fortschritt bleibt auf dem Gerät.
 
-In der Zahlenreise ordnest du Zahlwörter im Quiz zu. Unter «Heute» findest du auch die Comic-Werkstatt und das Handschrifttraining mit dem Apple Pencil.
+Die Menüs und Anleitungen gibt es jetzt auf Deutsch und Englisch. Mit dem optionalen Sprachpaket liest der Fuchs in beiden Sprachen vor. Deutsche Lesetexte sind in der englischen Ansicht gekennzeichnet.
 
-Version 2.5.0 ist im App Store erhältlich. Mit «Fuchs spricht» liest der Fuchs auf Wunsch vor. Du kannst Anleitungen, Rückmeldungen und Lesetexte mit vier Fuchsstimmen anhören. Für neu erzeugte Sprache brauchst du ein Gerät mit mindestens 8 GB Arbeitsspeicher und einen einmaligen WLAN-Download von rund 1,7 GB. Auf «Heute» gibt es einen zentralen Lautsprecher und die Stufen heissen «leicht», «mittel» und «knifflig».
+**Im internen Test** zeigt Version 2.6.2 beim Uhrlesen, ob die Stunde oder die Minuten schon stimmen. Im Wortblitz bleiben die Tasten beim Start an ihrem Platz.
 
-Die interne TestFlight-Version 2.5.1 (Build 70) ergänzt eine Bestätigung beim Löschen von Profilen und verbessert das Vorlesen im Zahlenquiz und nach abgeschlossenen Runden.
+[Im App Store](https://apps.apple.com/app/id6799122095) · [Fokusfuchs kennenlernen](/fokusfuchs-ios/) · [Comic-Werkstatt](/blog/fokusfuchs-2-2-comic-werkstatt/)
 
-[App kennenlernen](/fokusfuchs-ios/) · [Im App Store](https://apps.apple.com/ch/app/fokusfuchs/id6799122095) · [Comic-Werkstatt](/blog/fokusfuchs-2-2-comic-werkstatt/)
+## Track All
+
+![Track All App-Icon](/images/track-all/app-icon.png)
+
+**Version 1.0 für iPhone und iPad ab iOS 27.**
+
+Im App Store erhältlich in der [Schweiz](https://apps.apple.com/ch/app/track-all/id6791987500), in [Deutschland](https://apps.apple.com/de/app/track-all/id6791987500) und in [Österreich](https://apps.apple.com/at/app/track-all/id6791987500).
+
+Erfasse deine Mahlzeiten, passe Portionen an und vergleiche deine Einträge über mehrere Wochen. Für das manuelle Tagebuch brauchst du kein Konto.
+
+**Bei Apple eingereicht** ist Version 1.9.2 mit englischer Oberfläche und einem privaten Journal für Gewohnheiten. Die Rezeptsuche mit mehreren Zutaten wird in Version 1.9.3 intern getestet.
+
+[Track All kennenlernen](/track-all/) · [Support](/track-all/support/)
 
 ## M-Note
 
